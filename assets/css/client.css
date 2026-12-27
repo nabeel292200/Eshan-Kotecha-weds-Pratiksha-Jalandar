@@ -1,0 +1,8 @@
+/* Client additions, built from the existing Olive frame, eyebrow and button styles. */
+.couple .photo { width: min(100%, 22rem); margin: 0 auto; padding: 14px; }
+.couple .photo + .photo { margin-top: 1.6rem; }
+.couple .photo img { width: 100%; height: auto; }
+.closing .contact { margin: 1.4rem 0 1.6rem; }
+.closing .contact .eyebrow { color: #d8bf8c; }
+.closing .contact .btns { margin-top: .8rem; }
+.inv .label { white-space: pre-line; }
