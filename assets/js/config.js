@@ -1,7 +1,7 @@
 window.OLIVE_CONFIG = {
   "meta": {
-    "title": "Eshan & Pratiksha — Wedding Invitation",
-    "description": "You are warmly invited to the wedding of Eshan & Pratiksha · 27 January 2027."
+    "title": "Eshan & Pratiksha — Wedding Reception Invitation",
+    "description": "You are warmly invited to the wedding reception of Eshan & Pratiksha · 27 January 2027."
   },
   "sections": [
     "invitation",
@@ -16,7 +16,7 @@ window.OLIVE_CONFIG = {
   },
   "hero": {
     "eyebrow": "Together with their families",
-    "lead": "joyfully invite you to their wedding",
+    "lead": "joyfully invite you to their wedding reception",
     "names": [
       "Eshan",
       "Pratiksha"
@@ -32,7 +32,7 @@ window.OLIVE_CONFIG = {
       },
       {
         "kind": "body",
-        "text": "request the pleasure of your company\nat the wedding of their son"
+        "text": "request the pleasure of your company\nat the wedding reception of their son"
       },
       {
         "kind": "names",
@@ -52,7 +52,7 @@ window.OLIVE_CONFIG = {
     "eyebrow": "The most special day",
     "heading": "Save the Date",
     "note": "Scratch the card to reveal the date",
-    "kicker": "The Wedding of Eshan & Pratiksha",
+    "kicker": "The Wedding Reception of Eshan & Pratiksha",
     "day": "Wednesday",
     "date": "27 January 2027",
     "time": "11:00 AM · Royal Celebrations",
@@ -77,7 +77,7 @@ window.OLIVE_CONFIG = {
     "calendarLabel": "Add to calendar",
     "items": [
       {
-        "label": "Wedding",
+        "label": "Wedding Reception",
         "day": "Wednesday",
         "date": "27 January 2027",
         "time": "11:00 AM",
