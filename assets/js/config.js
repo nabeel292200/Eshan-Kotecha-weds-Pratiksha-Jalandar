@@ -36,11 +36,15 @@ window.OLIVE_CONFIG = {
       },
       {
         "kind": "names",
-        "text": "Eshan Kotecha\n&\nPratiksha Jalandar"
+        "text": "Eshan"
       },
       {
         "kind": "body",
-        "text": "daughter of\nMr. Mohansingh Jalandar\n& Mrs. Chhaya Jalandar"
+        "text": "with"
+      },
+      {
+        "kind": "names",
+        "text": "Pratiksha"
       },
       {
         "kind": "body",
@@ -59,10 +63,10 @@ window.OLIVE_CONFIG = {
     "calendar": "Add to calendar",
     "start": "2027-01-27T11:00:00+05:30",
     "end": "2027-01-27T15:00:00+05:30",
-    "location": "Royal Celebrations, Punapur Road, Pardi, Nagpur, Maharashtra"
+    "location": "Royal Celebrations, Pardi, Nagpur"
   },
   "countdown": {
-    "eyebrow": "Until we say I do",
+    "eyebrow": "",
     "heading": "Countdown",
     "targetIso": "2027-01-27T11:00:00+05:30",
     "days": "Days",
@@ -72,7 +76,7 @@ window.OLIVE_CONFIG = {
   },
   "events": {
     "eyebrow": "Join us for",
-    "heading": "The Celebrations",
+    "heading": "The Celebration",
     "venueLabel": "Venue location",
     "calendarLabel": "Add to calendar",
     "items": [
@@ -82,7 +86,7 @@ window.OLIVE_CONFIG = {
         "date": "27 January 2027",
         "time": "11:00 AM",
         "venue": "Royal Celebrations",
-        "address": "Punapur Road, Pardi, Nagpur",
+        "address": "Pardi, Nagpur",
         "start": "2027-01-27T11:00:00+05:30",
         "end": "2027-01-27T15:00:00+05:30",
         "mapUrl": "https://maps.app.goo.gl/2FuCuugEWhhgdq72A?g_st=ac",
@@ -123,26 +127,15 @@ window.OLIVE_CONFIG = {
   "photos": {
     "eyebrow": "Together, always",
     "heading": "The Couple",
-    "items": [
-      {
-        "src": "assets/images/couple-1.webp",
-        "width": 1200,
-        "height": 900
-      },
-      {
-        "src": "assets/images/couple-2.webp",
-        "width": 1000,
-        "height": 1333
-      }
-    ],
+    "items": [],
     "alt": "Eshan & Pratiksha"
   },
   "contact": {
     "label": "For any queries",
     "numbers": [
-      "94201 90899",
-      "93731 03129",
-      "97677 66463"
+      { "name": "Kushal Baid", "number": "94201 80966" },
+      { "name": "Praful Bharut", "number": "93731 03129" },
+      { "name": "Saurabh Kotecha", "number": "97677 66463" }
     ]
   }
 };

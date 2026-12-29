@@ -1,9 +1,43 @@
 /* Client additions, built from the existing Olive frame, eyebrow and button styles. */
+/* The first page arrives with the crossfade: no empty paper before the artwork and names. */
+#cover { transition-duration: .5s; }
+body.go .greenery-drop { animation-duration: .8s; animation-delay: 0s; }
+body.go .banquet-rise { animation-duration: .8s; animation-delay: 0s; }
+body.go .chandelier-drop { animation-duration: 1.2s; animation-delay: 0s; }
+body.go .chandelier { animation-delay: 1.2s; }
+body.go .hero-text > *, body.go .names span { animation-duration: .7s; }
+body.go .hero-text > :nth-child(1) { animation-delay: 0s; }
+body.go .hero-text > :nth-child(2) { animation-delay: .06s; }
+body.go .names span:nth-child(1) { animation-delay: .12s; }
+body.go .names span:nth-child(2) { animation-delay: .18s; }
+body.go .names span:nth-child(3) { animation-delay: .24s; }
+body.go .hero-text > .rule { animation-duration: .7s; animation-delay: .3s; }
+body.go .hero-text > :nth-child(5) { animation-delay: .36s; }
+body.go .hero-text > :nth-child(6) { animation-delay: .42s; }
+
+.eyebrow:empty { display: none; }
+/* "Eshan / with / Pratiksha" reads as one group. */
+.inv .nm:has(+ .body + .nm) { margin-bottom: 0; }
+.inv .nm + .body:has(+ .nm) { margin-block: .1rem; }
+.inv .nm + .body + .nm { margin-top: 0; }
+
 .couple .photo { width: min(100%, 22rem); margin: 0 auto; padding: 14px; }
 .couple .photo + .photo { margin-top: 1.6rem; }
 .couple .photo img { width: 100%; height: auto; }
 .closing .contact { margin: 1.4rem 0 1.6rem; }
 .closing .contact .eyebrow { color: #d8bf8c; }
-.closing .contact .btns { margin-top: .8rem; }
+.closing .contact .btns { flex-direction: column; align-items: center; margin-top: .8rem; }
+.closing .contact .btn { width: min(100%, 20rem); justify-content: space-between; letter-spacing: .1em; font-size: .7rem; white-space: nowrap; }
 .inv .label { white-space: pre-line; }
 .lead, .scratch .k { text-wrap: balance; }
+/* Keep "Wedding Reception" clear of the timeline on phones. */
+.ev h3 { font-size: 1.3rem; }
+
+/* Scroll cue between the first page's text and the banquet artwork. */
+.scroll-cue { position: relative; z-index: 2; flex: none; align-self: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; min-height: 44px; padding: .3rem 1rem; font: 600 .68rem/1.4 var(--serif); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--ink); opacity: 0; visibility: hidden; }
+.scroll-cue span { margin-right: -.2em; }
+body.go .scroll-cue { visibility: visible; animation: cue-in .7s ease .9s forwards; }
+body.go .scroll-cue svg { animation: cue-bob 1.8s ease-in-out 1.6s infinite; }
+@keyframes cue-in { to { opacity: 1; } }
+@keyframes cue-bob { 50% { transform: translateY(6px); } }
+@media (prefers-reduced-motion:reduce) { body.go .scroll-cue { opacity: 1; } }
